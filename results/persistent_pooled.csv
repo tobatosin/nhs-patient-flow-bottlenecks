@@ -1,0 +1,93 @@
+target_def,outcome,algorithm,model,pr_auc_pooled,roc_auc_pooled
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M0 baseline,0.41781667048396726,0.6505636070853462
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M1 +workforce,0.43754414846737383,0.7105475040257649
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M2 +capacity,0.3702733970582708,0.6892109500805154
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M3 +demand,0.35948370370160654,0.673107890499195
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M4 all three,0.45502908158243,0.7407407407407408
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M4 − workforce,0.37277528823501516,0.6888083735909822
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M4 − capacity,0.4441560972536126,0.7399355877616747
+"Main (worst 25%, ≥50% of months)",Trolley waits,logistic,M4 − demand,0.4334177000905076,0.7177938808373591
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M0 baseline,0.37765281658413696,0.6211755233494363
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M1 +workforce,0.37992788803987226,0.6686795491143317
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M2 +capacity,0.37417239677753866,0.7137681159420289
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M3 +demand,0.29937866463719665,0.6598228663446055
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M4 all three,0.33291045388571333,0.6787439613526569
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M4 − workforce,0.36172632324407217,0.716988727858293
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M4 − capacity,0.32442005698925175,0.645330112721417
+"Main (worst 25%, ≥50% of months)",Trolley waits,boosting,M4 − demand,0.3513203253617029,0.6871980676328502
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M0 baseline,0.39251456738529744,0.7169540229885056
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M1 +workforce,0.47574274687656565,0.7503591954022988
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M2 +capacity,0.3913373580105249,0.6871408045977011
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M3 +demand,0.44821988858774536,0.7216235632183908
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M4 all three,0.49639197937951296,0.7270114942528736
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M4 − workforce,0.41527845683870074,0.7040229885057471
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M4 − capacity,0.5298866546048469,0.7611350574712643
+"Main (worst 25%, ≥50% of months)",Handover delays,logistic,M4 − demand,0.43306434915210107,0.7101293103448275
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M0 baseline,0.3924267332438476,0.6892959770114941
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M1 +workforce,0.45915657507750945,0.7686781609195402
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M2 +capacity,0.35144294150717764,0.6329022988505748
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M3 +demand,0.40950913296502833,0.7216235632183908
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M4 all three,0.47195283822101436,0.7033045977011494
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M4 − workforce,0.4158110173496309,0.6954022988505747
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M4 − capacity,0.4739483808385522,0.7385057471264368
+"Main (worst 25%, ≥50% of months)",Handover delays,boosting,M4 − demand,0.4661688935679178,0.7410201149425287
+Persistence ≥40% of months,Trolley waits,logistic,M0 baseline,0.467765420460471,0.6920366455250175
+Persistence ≥40% of months,Trolley waits,logistic,M1 +workforce,0.45094382957243717,0.7026074700493306
+Persistence ≥40% of months,Trolley waits,logistic,M4 all three,0.5682826165030086,0.7350246652572234
+Persistence ≥40% of months,Trolley waits,boosting,M0 baseline,0.44794988394673296,0.663495419309373
+Persistence ≥40% of months,Trolley waits,boosting,M1 +workforce,0.4535128365485829,0.6782945736434108
+Persistence ≥40% of months,Trolley waits,boosting,M4 all three,0.45975967010112395,0.689570119802678
+Persistence ≥40% of months,Handover delays,logistic,M0 baseline,0.4638305830663436,0.7251153592617008
+Persistence ≥40% of months,Handover delays,logistic,M1 +workforce,0.5154578092620805,0.7551087673038893
+Persistence ≥40% of months,Handover delays,logistic,M4 all three,0.5360220413527896,0.7475280158206987
+Persistence ≥40% of months,Handover delays,boosting,M0 baseline,0.4532640175433211,0.7191825972313778
+Persistence ≥40% of months,Handover delays,boosting,M1 +workforce,0.5367923700316407,0.7715886618325642
+Persistence ≥40% of months,Handover delays,boosting,M4 all three,0.4440786498639089,0.6941331575477917
+Persistence ≥60% of months,Trolley waits,logistic,M0 baseline,0.46556038143700135,0.7417021276595744
+Persistence ≥60% of months,Trolley waits,logistic,M1 +workforce,0.4815740870218029,0.7578723404255319
+Persistence ≥60% of months,Trolley waits,logistic,M4 all three,0.46292813588798876,0.8008510638297872
+Persistence ≥60% of months,Trolley waits,boosting,M0 baseline,0.4264840473807842,0.7076595744680851
+Persistence ≥60% of months,Trolley waits,boosting,M1 +workforce,0.3867043204337578,0.6872340425531915
+Persistence ≥60% of months,Trolley waits,boosting,M4 all three,0.26548757596893585,0.6246808510638298
+Persistence ≥60% of months,Handover delays,logistic,M0 baseline,0.32734032378356526,0.7051063829787234
+Persistence ≥60% of months,Handover delays,logistic,M1 +workforce,0.42312120652764806,0.7778723404255319
+Persistence ≥60% of months,Handover delays,logistic,M4 all three,0.446295635868675,0.7463829787234043
+Persistence ≥60% of months,Handover delays,boosting,M0 baseline,0.3082600941598602,0.6889361702127659
+Persistence ≥60% of months,Handover delays,boosting,M1 +workforce,0.4235580638398076,0.7021276595744681
+Persistence ≥60% of months,Handover delays,boosting,M4 all three,0.3545136583302309,0.6429787234042553
+Worst 20% each month,Trolley waits,logistic,M0 baseline,0.4912514978904122,0.7342079689018465
+Worst 20% each month,Trolley waits,logistic,M1 +workforce,0.4659425415937435,0.7356656948493683
+Worst 20% each month,Trolley waits,logistic,M4 all three,0.40958616793292774,0.782798833819242
+Worst 20% each month,Trolley waits,boosting,M0 baseline,0.47527161735715817,0.7123420796890184
+Worst 20% each month,Trolley waits,boosting,M1 +workforce,0.358679989545593,0.7147716229348883
+Worst 20% each month,Trolley waits,boosting,M4 all three,0.27330390584658043,0.6817298347910592
+Worst 20% each month,Handover delays,logistic,M0 baseline,0.3223494422798895,0.7119148936170212
+Worst 20% each month,Handover delays,logistic,M1 +workforce,0.36230211356370334,0.7170212765957447
+Worst 20% each month,Handover delays,logistic,M4 all three,0.4016919681056456,0.7012765957446808
+Worst 20% each month,Handover delays,boosting,M0 baseline,0.2946584975935716,0.6706382978723404
+Worst 20% each month,Handover delays,boosting,M1 +workforce,0.3672691997901395,0.6719148936170213
+Worst 20% each month,Handover delays,boosting,M4 all three,0.3068695238726304,0.5685106382978723
+Worst 33% each month,Trolley waits,logistic,M0 baseline,0.4872724746381363,0.664873417721519
+Worst 33% each month,Trolley waits,logistic,M1 +workforce,0.5094347642877054,0.7079113924050633
+Worst 33% each month,Trolley waits,logistic,M4 all three,0.5442831547434359,0.7325949367088608
+Worst 33% each month,Trolley waits,boosting,M0 baseline,0.46132540407120115,0.6563291139240506
+Worst 33% each month,Trolley waits,boosting,M1 +workforce,0.5200088189239437,0.7056962025316456
+Worst 33% each month,Trolley waits,boosting,M4 all three,0.537158134716877,0.7310126582278481
+Worst 33% each month,Handover delays,logistic,M0 baseline,0.5592614567187868,0.737648530331457
+Worst 33% each month,Handover delays,logistic,M1 +workforce,0.5824355739910366,0.7748592870544091
+Worst 33% each month,Handover delays,logistic,M4 all three,0.5770703101315914,0.7485928705440901
+Worst 33% each month,Handover delays,boosting,M0 baseline,0.4896673347326611,0.707942464040025
+Worst 33% each month,Handover delays,boosting,M1 +workforce,0.6058151657329226,0.784865540963102
+Worst 33% each month,Handover delays,boosting,M4 all three,0.5948832165119405,0.7642276422764228
+Worst 25% on average rate,Trolley waits,logistic,M0 baseline,0.3450084726269472,0.6194756554307117
+Worst 25% on average rate,Trolley waits,logistic,M1 +workforce,0.4190019412164486,0.6745318352059925
+Worst 25% on average rate,Trolley waits,logistic,M4 all three,0.4670881946150165,0.7108614232209738
+Worst 25% on average rate,Trolley waits,boosting,M0 baseline,0.348394281807995,0.5820224719101124
+Worst 25% on average rate,Trolley waits,boosting,M1 +workforce,0.34609816004912386,0.598876404494382
+Worst 25% on average rate,Trolley waits,boosting,M4 all three,0.30121494986680997,0.5737827715355805
+Worst 25% on average rate,Handover delays,logistic,M0 baseline,0.36456004516965723,0.7078651685393258
+Worst 25% on average rate,Handover delays,logistic,M1 +workforce,0.46468645582905793,0.7468164794007491
+Worst 25% on average rate,Handover delays,logistic,M4 all three,0.4983639855463808,0.7359550561797753
+Worst 25% on average rate,Handover delays,boosting,M0 baseline,0.3277637236888084,0.6621722846441948
+Worst 25% on average rate,Handover delays,boosting,M1 +workforce,0.42896066051793114,0.7333333333333334
+Worst 25% on average rate,Handover delays,boosting,M4 all three,0.4235486947008569,0.6689138576779027

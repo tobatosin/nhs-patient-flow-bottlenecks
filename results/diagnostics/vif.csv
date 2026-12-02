@@ -1,0 +1,29 @@
+model,outcome,measure,vif
+Between trusts,Trolley waits,Staff per attendance,4.343952903341521
+Between trusts,Trolley waits,Sickness absence,2.3711017195894115
+Between trusts,Trolley waits,Work-pressure score,1.3306793988134817
+Between trusts,Trolley waits,Attendances per bed,4.45338409543023
+Between trusts,Trolley waits,Bed occupancy,1.6281157310269185
+Between trusts,Trolley waits,Discharged on ready day,1.3924515151862142
+Between trusts,Trolley waits,Average discharge delay,1.3895351651345078
+Between trusts,Handover delays,Staff per attendance,4.343952903341521
+Between trusts,Handover delays,Sickness absence,2.3711017195894115
+Between trusts,Handover delays,Work-pressure score,1.3306793988134817
+Between trusts,Handover delays,Attendances per bed,4.45338409543023
+Between trusts,Handover delays,Bed occupancy,1.6281157310269185
+Between trusts,Handover delays,Discharged on ready day,1.3924515151862142
+Between trusts,Handover delays,Average discharge delay,1.3895351651345078
+Within trusts,Trolley waits,Staff per attendance,3.5840363058843083
+Within trusts,Trolley waits,Sickness absence,1.0037766458492163
+Within trusts,Trolley waits,Work-pressure score,1.0269762544476382
+Within trusts,Trolley waits,Bed occupancy,1.0033672825964033
+Within trusts,Trolley waits,Discharged on ready day,1.0262636155251998
+Within trusts,Trolley waits,Average discharge delay,1.0231261127598401
+Within trusts,Trolley waits,Attendances vs earlier level,3.585122305020714
+Within trusts,Handover delays,Staff per attendance,3.5842525600960284
+Within trusts,Handover delays,Sickness absence,1.0038081929549116
+Within trusts,Handover delays,Work-pressure score,1.0266058618341016
+Within trusts,Handover delays,Bed occupancy,1.0037232601037422
+Within trusts,Handover delays,Discharged on ready day,1.0263617406677643
+Within trusts,Handover delays,Average discharge delay,1.0232550571326173
+Within trusts,Handover delays,Attendances vs earlier level,3.5854385286407786
